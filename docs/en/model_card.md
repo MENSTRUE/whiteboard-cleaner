@@ -1,5 +1,7 @@
 # Model Card — Whiteboard Cleaner (`unet_cleaner` ONNX)
-- **Task:** Illumination normalization, shadow/glare removal, and denoising for document and whiteboard images.
-- **Training Data:** `2,352` MD5-unique images from `multitype_docs_reallife_8k` and `scanned_docs_vlm_ocr` (`1,646` train / `353` val / `353` test) with paired synthetic degradations.
-- **Held-Out Test Metrics (`n=353`):** PSNR `26.40 dB` (`95% CI: 25.90–26.87 dB`), SSIM `0.9141`, Ink Dice `0.8616`, Gain `+15.24 dB`.
-- **Limitations:** Fixed `256x256` network input resolution; evaluated on synthetic degradations rather than paired physical whiteboard captures.
+
+- **Architecture:** Residual U-Net (`base=24`), ONNX Opset 17 (`models/whiteboard_cleaner.onnx`).
+- **Input / Output:** `degraded_image` `[batch, 3, 256, 256]` `float32 [0, 1]` -> `cleaned_image` `[batch, 3, 256, 256]` `float32 [0, 1]`.
+- **ONNX Parity:** `max_abs_diff = 5.96e-07`, `median_ms_cpu = 54.6 ms`.
+- **Held-Out Test (`n=353`):** PSNR `26.40 dB` (`95% CI: 25.90–26.87 dB`), SSIM `0.9141`, Ink Dice `0.8616`, Gain `+15.24 dB`.
+- **Restrictions:** Not intended for forensic/legal document verification requiring unaltered original pixels; fixed `256x256` resolution can soften very small text.

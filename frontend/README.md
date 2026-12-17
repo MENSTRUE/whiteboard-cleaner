@@ -1,6 +1,11 @@
-# Frontend — Whiteboard Cleaner (React + TypeScript + Tailwind)
+# Frontend — Whiteboard Cleaner Studio (React + TypeScript + Tailwind)
 
-Interactive before-after restoration viewer connected to FastAPI `/api/health` and `/api/clean`.
+3-column Precision Imaging Workbench (`ControlRail`, `InteractiveCanvas`, `TelemetryRail`) connected to FastAPI `/api/*`.
+
+## Features
+- Draggable Split-Curtain comparator (`Before vs After`) with zoom (`75%–200%`).
+- 4 viewport modes: `Split Curtain`, `Side-by-Side`, `Residual Heatmap`, and `AI vs OpenCV`.
+- Live 32-bin SVG Luminance Histogram, Uniformity/Sharpness telemetry, CPU latency breakdown, Validation Benchmark chart, and PNG export.
 
 ## Build & Dev
 ```powershell
