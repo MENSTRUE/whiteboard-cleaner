@@ -1,4 +1,4 @@
-# Day 62 — Whiteboard Cleaner: Document & Board Illumination/Noise Restoration
+﻿# Day 62 — Whiteboard Cleaner: Document & Board Illumination/Noise Restoration
 
 [![Series](https://img.shields.io/badge/100%20Days%20of%20Projects-Day%2062-10b981)](#1-project-title-dan-identitas-proyek)
 [![Model](https://img.shields.io/badge/Champion-UNetCleaner%20ONNX%20(Opset%2017)-0ea5e9)](#20-model-architecture)
@@ -118,7 +118,7 @@ Arsitektur lengkap diuraikan pada [docs/id/architecture.md](docs/id/architecture
 
 | Sumber Data | Identitas & Lokasi | Jumlah Berkas Digunakan | Status Penggunaan |
 |---|---|---|---|
-| **Scanned Docs VLM OCR (`scanned_docs_vlm_ocr`)** | Paket Kaggle: [`loliwibu/day-62-dataset`](https://www.kaggle.com/datasets/loliwibu/day-62-dataset) (`/kaggle/input/datasets/loliwibu/day-62-dataset/day62_whiteboard_cleaner/scanned_docs_vlm_ocr/dataset`) — kategori: `ADVE`, `Email`, `Form`, `Letter`, `Memo`, `News`, `Note`, `Report`, `Resume`, `Scientific` | `1.664` gambar bersih unik | **Digunakan** (Training, Val, Test) |
+| **Scanned Docs VLM OCR (`scanned_docs_vlm_ocr`)** | Sumber Asli: [`suvroo/scanned-images-dataset-for-ocr-and-vlm-finetuning`](https://www.kaggle.com/datasets/suvroo/scanned-images-dataset-for-ocr-and-vlm-finetuning) (Tobacco-3482, 10 kelas: `ADVE`, `Email`, `Form`, `Letter`, `Memo`, `News`, `Note`, `Report`, `Resume`, `Scientific`) · Mirror: `loliwibu/day-62-dataset` | `1.664` gambar bersih unik | **Digunakan** (Training, Val, Test) |
 | **Multitype Docs Real-Life 8k (`multitype_docs_reallife_8k`)** | Paket Kaggle: [`loliwibu/day-62-dataset`](https://www.kaggle.com/datasets/loliwibu/day-62-dataset) (`/kaggle/input/datasets/loliwibu/day-62-dataset/day62_whiteboard_cleaner/multitype_docs_reallife_8k`) — kategori: `document`, `form`, `invoice`, `real_life` | `688` gambar bersih unik | **Digunakan** (Training, Val, Test) |
 
 - **Penyimpanan Lokal:** Folder `datasets/` **tidak disertakan di dalam repository Git**; seluruh inventaris dan audit tersimpan pada `reports/image_inventory_full.csv`, `reports/dataset_audit.json`, dan `reports/split_manifest.csv`.
