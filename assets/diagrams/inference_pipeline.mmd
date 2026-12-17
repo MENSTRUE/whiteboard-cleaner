@@ -1,0 +1,5 @@
+flowchart LR
+    A[Upload Foto Whiteboard / Dokumen] --> B[Resize 256x256 RGB 0..1]
+    B --> C[ONNX Runtime whiteboard_cleaner.onnx]
+    C --> D[Optional Post-Enhance / Binarize]
+    D --> E[Before-After Slider & Export PNG/PDF]

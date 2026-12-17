@@ -1,0 +1,28 @@
+{
+  "project": "Day 62 \u2014 Whiteboard Cleaner",
+  "champion_model": "unet_cleaner",
+  "img_size": 256,
+  "input_range": "[0.0, 1.0] RGB NCHW float32",
+  "output_range": "[0.0, 1.0] RGB NCHW float32",
+  "onnx_export": {
+    "onnx_file": "whiteboard_cleaner.onnx",
+    "exported_architecture": "unet_cleaner",
+    "size_bytes": 1723294,
+    "size_kb": 1723.29,
+    "input_shape": [
+      "batch",
+      3,
+      256,
+      256
+    ],
+    "output_shape": [
+      "batch",
+      3,
+      256,
+      256
+    ],
+    "max_abs_diff": 5.960464477539062e-07,
+    "median_ms_cpu": 54.580165500055955,
+    "passed": true
+  }
+}

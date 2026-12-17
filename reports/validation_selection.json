@@ -1,0 +1,8 @@
+{
+  "champion_model": "unet_cleaner",
+  "selected_on": "validation_psnr",
+  "val_psnr": 26.348215110491598,
+  "val_ssim": 0.9117023512594423,
+  "val_mae": 0.02768618335255498,
+  "val_ink_dice": 0.8589058309110988
+}

@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "md5_deduplicated": true,
+  "train_count": 1646,
+  "val_count": 353,
+  "test_count": 353
+}

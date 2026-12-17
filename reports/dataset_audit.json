@@ -1,0 +1,35 @@
+{
+  "data_root": "/kaggle/input/datasets/loliwibu/day-62-dataset/day62_whiteboard_cleaner",
+  "total_files_scanned": 12013,
+  "extension_counts": {
+    ".jpg": 6009,
+    ".json": 2711,
+    ".png": 1738,
+    ".txt": 1555
+  },
+  "total_images_discovered": 7747,
+  "candidate_sampled": 2356,
+  "corrupt_or_too_small_removed": 0,
+  "exact_md5_duplicates_removed": 4,
+  "clean_images_used": 2352,
+  "by_source": {
+    "scanned_docs_vlm_ocr": 1664,
+    "multitype_docs_reallife_8k": 688
+  },
+  "by_category": {
+    "document": 172,
+    "form": 172,
+    "invoice": 172,
+    "real_life": 172,
+    "Email": 172,
+    "Form": 172,
+    "Scientific": 172,
+    "Letter": 172,
+    "Memo": 172,
+    "Note": 172,
+    "Report": 172,
+    "News": 171,
+    "ADVE": 169,
+    "Resume": 120
+  }
+}

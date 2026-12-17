@@ -1,0 +1,3 @@
+source,id_psnr,cv_psnr,ai_psnr,ai_ssim,ai_ink_dice
+multitype_docs_reallife_8k,12.2911,19.5319,24.8516,0.8746,0.8423
+scanned_docs_vlm_ocr,10.6835,21.2966,27.0496,0.9305,0.8697

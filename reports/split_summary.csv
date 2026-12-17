@@ -1,0 +1,4 @@
+split,multitype_docs_reallife_8k,scanned_docs_vlm_ocr,total
+test,104,249,353
+train,481,1165,1646
+val,103,250,353
